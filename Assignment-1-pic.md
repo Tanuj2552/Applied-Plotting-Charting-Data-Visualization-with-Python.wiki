@@ -1,0 +1,2 @@
+Welcome to the Applied-Plotting-Charting-Data-Visualization-with-Python wiki!
+![](file:///C:/Users/owner/Desktop/coursera%20programs/Applied%20data%20plotting,%20visualization%20with%20python/assignment%201%20pic.jpg)
